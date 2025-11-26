@@ -1,0 +1,67 @@
+[
+  {
+    "articleTitle": "Exploring Papua",
+    "comments": [
+      {
+        "username": "Andi",
+        "comment": "Papua memang kaya sekali! Semoga bisa ke Raja Ampat suatu hari."
+      },
+      {
+        "username": "Michelle",
+        "comment": "Biodiversitas Papua luar biasa, harus dijaga benar-benar."
+      }
+    ]
+  },
+  {
+    "articleTitle": "Kalimantan Rainforests",
+    "comments": [
+      {
+        "username": "Rudi",
+        "comment": "Miris lihat hutan Kalimantan makin berkurang tiap tahun."
+      },
+      {
+        "username": "Sarah",
+        "comment": "Semoga program konservasi bisa lebih tegas dan efektif."
+      }
+    ]
+  },
+  {
+    "articleTitle": "Sumatra Conservation",
+    "comments": [
+      {
+        "username": "Kevin",
+        "comment": "Sulit dipercaya bahwa hanya sedikit harimau Sumatra yang tersisa."
+      },
+      {
+        "username": "Lina",
+        "comment": "Perlu edukasi lebih banyak untuk mengurangi perburuan."
+      }
+    ]
+  },
+  {
+    "articleTitle": "Balinese Culture and Rituals",
+    "comments": [
+      {
+        "username": "Dewi",
+        "comment": "Budaya Bali itu unik banget, setiap upacara selalu indah."
+      },
+      {
+        "username": "Tom",
+        "comment": "Saya suka filosofi keseimbangan dalam budaya Bali."
+      }
+    ]
+  },
+  {
+    "articleTitle": "Sustainable Farming in Java",
+    "comments": [
+      {
+        "username": "Budi",
+        "comment": "Keren kalau banyak petani mulai pakai metode organik."
+      },
+      {
+        "username": "Siti",
+        "comment": "Dukung pertanian berkelanjutan demi masa depan yang lebih sehat."
+      }
+    ]
+  }
+]
