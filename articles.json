@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Exploring Papua",
+    "image": "assets/article_page/papua.jpg",
+    "category": "Nature",
+    "content": "Papua is rich with unique flora and fauna not found elsewhere. The island’s biodiversity is among the most diverse on Earth, with hundreds of species that exist nowhere else. From the vibrant birds of paradise to untouched coral reefs in Raja Ampat, Papua is a natural wonder waiting to be explored. Preserving its forests and ecosystems is crucial not only for Indonesia but for the balance of the planet’s environment."
+  },
+  {
+    "title": "Kalimantan Rainforests",
+    "image": "assets/article_page/kalimantan.jpg",
+    "category": "Nature",
+    "content": "Kalimantan has one of the oldest rainforests in the world, home to diverse species of plants and wildlife, including orangutans and proboscis monkeys. However, illegal logging and palm oil plantations threaten these habitats. Conservation programs and sustainable practices are vital to ensure the survival of this ancient ecosystem and to protect the future of the people who depend on it."
+  },
+  {
+    "title": "Sumatra Conservation",
+    "image": "assets/article_page/sumatra.jpg",
+    "category": "Wildlife",
+    "content": "Sumatra is one of the last places on Earth where tigers, rhinos, and elephants coexist in the wild. The island’s dense rainforests are under severe threat from deforestation and poaching. Conservation efforts are being made through national parks and rehabilitation programs to save these endangered species. By protecting Sumatra’s wildlife, we are preserving the natural heritage of Indonesia for generations to come."
+  },
+  {
+    "title": "Balinese Culture and Rituals",
+    "image": "assets/article_page/bali.jpg",
+    "category": "Culture",
+    "content": "Bali has a rich cultural heritage shaped by Hindu traditions and spiritual ceremonies. The island is known for its temples, offerings, and community gatherings that promote harmony between humans, nature, and the divine. Balinese rituals are not just religious acts but expressions of art, music, and dance that reflect deep respect for life and balance in the universe."
+  },
+  {
+    "title": "Sustainable Farming in Java",
+    "image": "assets/article_page/java.jpg",
+    "category": "Agriculture",
+    "content": "Farmers in Java are adopting eco-friendly agriculture techniques such as organic composting, crop rotation, and reduced pesticide use. These sustainable methods improve soil health and protect the environment while ensuring better productivity in the long term. Supporting local farmers and sustainable food systems is key to building a greener and healthier Indonesia."
+  }
+]
